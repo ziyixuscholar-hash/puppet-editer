@@ -1,0 +1,7 @@
+/target/
+/.idea/
+/.vscode/
+/.lwjgl/
+*.iml
+__pycache__/
+hs_err_pid*.log
